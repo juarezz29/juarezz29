@@ -1,151 +1,62 @@
 
 <div align="center">
 
-# ✦ HOLA, SOY AZU ✦
+<img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:18243B,50:353052,100:18243B&text=▅▀▅%20%20▀█▄%20%20▐▄█%20%20█▄&fontColor=E5E7F2&fontSize=48&fontAlignY=42&desc=LEVEL%2001%20%E2%80%94%20QUALITY%20ASSURANCE&descAlignY=65&descSize=15&animation=fadeIn" width="100%" />
 
-### `QA · AUTOMATIZACIÓN · DESARROLLO WEB`
-
-*Construyendo, probando y aprendiendo una línea de código a la vez.*
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+**CLASS: SOFTWARE DEVELOPER IN PROGRESS**
 
 </div>
 
-<table>
-<tr>
-<td width="60%" valign="top">
+---
 
-## > Sobre mí
+## 〔 SOBRE MÍ 〕
 
-Soy desarrolladora en formación, con interés en la Calidad de Software y el Desarrollo Web.
+Soy una profesional de IT con experiencia en **Quality Assurance**, que está desarrollando y fortaleciendo su perfil en **QA Automation y Desarrollo de Software**.
 
-Me gusta construir soluciones, analizar cómo funcionan las aplicaciones, encontrar errores y buscar formas de mejorar los procesos mediante la automatización.
+Me interesa construir soluciones, mejorar la calidad de las aplicaciones y optimizar procesos mediante la automatización. También exploro herramientas y tecnologías vinculadas a la **Inteligencia Artificial**, integrándolas en mi aprendizaje y en proyectos prácticos.
 
-Estoy dando pasos cada vez más firmes en el mundo de la programación y la tecnología.
+---
 
-</td>
-<td width="40%" valign="top">
+## 〔 TECNOLOGÍAS 〕
 
-### `~/perfil`
+<sub>LEVEL UP — SKILLS & TOOLS</sub>
 
-```text
-> QA
-> AUTOMATION
-> WEB DEVELOPMENT
-> LEARNING
-> BUILDING PROJECTS
-```
+<!-- Las tecnologías se incorporarán cuando terminemos de organizar tus aptitudes. -->
 
-</td>
-</tr>
-</table>
+---
 
-## ✦ ÁREAS DE INTERÉS
+## 〔 FORMACIÓN 〕
 
-<table>
-<tr>
-<td align="center" width="25%">
+<sub>KNOWLEDGE & TRAINING</sub>
 
-### `</>`
+- Desarrollo Web Full Stack — UTN
+- Tecnicatura en Programación — UTN
+- Backend — Potrero Digital
+- Samsung Innovation Campus — Big Data
 
-**Desarrollo Web**
+---
 
-Proyectos y soluciones web.
+## 〔 PROYECTOS 〕
 
-</td>
-<td align="center" width="25%">
+<sub>QUEST LOG — MY WORK</sub>
 
-### ◉
+<!-- Próximamente: proyectos y repositorios destacados. -->
 
-**Calidad de Software**
+---
 
-Pruebas y análisis.
+## 〔 CONTACTO 〕
 
-</td>
-<td align="center" width="25%">
+<sub>PLAYER CONNECTION — FIND ME</sub>
 
-### ⚙
+<div align="center">
 
-**Automatización**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-353052?style=for-the-badge&logo=linkedin&logoColor=E5E7F2)](https://www.linkedin.com/in/sheilajuarez/)
+[![GitHub](https://img.shields.io/badge/GitHub-18243B?style=for-the-badge&logo=github&logoColor=E5E7F2)](https://github.com/juarezz29)
 
-Procesos de prueba automatizados.
-
-</td>
-<td align="center" width="25%">
-
-### ⌘
-
-**Tecnología**
-
-Exploración y aprendizaje.
-
-</td>
-</tr>
-</table>
-
-## ✦ TECNOLOGÍAS
-
-> Próximamente: herramientas y lenguajes que forman parte de mi recorrido.
-
-## ✦ APRENDIENDO
-
-> Mi recorrido de formación y nuevos desafíos.
-
-## ✦ PROYECTOS DESTACADOS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ▣ Portfolio Web
-
-Mi espacio personal para presentar proyectos, conocimientos y experiencia.
-
-`EN CONSTRUCCIÓN`
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ QA & Automation
-
-Proyectos relacionados con pruebas de software y automatización.
-
-`EN CONSTRUCCIÓN`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⌘ Desarrollo
-
-Proyectos de programación y desarrollo web.
-
-`EN CONSTRUCCIÓN`
-
-</td>
-<td width="50%" valign="top">
-
-### ✧ Exploración tecnológica
-
-Experimentos y proyectos con nuevas herramientas.
-
-`EN CONSTRUCCIÓN`
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
 <div align="center">
-
-### ✦ CONECTEMOS ✦
-
-*Gracias por visitar mi perfil.*
-
-[GitHub](https://github.com/juarezz29)
-
-`END OF FILE_`
-
+<sub>CONTINUE THE QUEST · KEEP LEARNING · KEEP BUILDING</sub>
 </div>
