@@ -1,0 +1,27 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250">
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1">
+      <stop stop-color="#18243B"/>
+      <stop offset="1" stop-color="#353052"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="250" fill="url(#sky)"/>
+  <g fill="#52658B" opacity=".65">
+    <path d="M0 65h80V45h40V25h80v20h40v20h60v40h-60v20h-80v-20h-80V85H0z"/>
+    <path d="M650 55h70V35h50V15h90v20h50v20h90v60h-80v20h-90v-20h-80V95h-100z"/>
+  </g>
+  <g fill="#796B9B" opacity=".55">
+    <path d="M180 175h80v-20h40v-20h80v20h40v20h60v40H180z"/>
+    <path d="M650 180h60v-20h50v-20h80v20h50v20h110v40H650z"/>
+  </g>
+  <g fill="#A6B4D4" opacity=".55">
+    <path d="M0 210h100v-20h50v20h70v20H0z"/>
+    <path d="M850 10h50v20h100V10z"/>
+  </g>
+  <g font-family="monospace" text-anchor="middle">
+    <text x="500" y="112" fill="#E5E7F2" font-size="54" font-weight="bold">▅▀▅  ▀█▄  ▐▄█  █▄</text>
+    <text x="500" y="157" fill="#B8C7E9" font-size="17">LEVEL 01 — QUALITY ASSURANCE</text>
+    <text x="500" y="184" fill="#C4B7E9" font-size="14">CLASS: SOFTWARE DEVELOPER IN PROGRESS</text>
+  </g>
+</svg>
