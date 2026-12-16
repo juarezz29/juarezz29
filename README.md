@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./azu_pixel_clouds_fixed.gif" width="75%" alt="AZU Pixel Clouds">
+  <img src="./azu_pixel_clouds_small.gif" width="100%" alt="AZU Pixel Clouds">
 </div>
 
 <div align="center">
