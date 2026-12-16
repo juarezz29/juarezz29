@@ -5,7 +5,7 @@
 <div align="center">
   <img src="./azu_pixel_clouds.gif" width="75%" alt="AZU - Pixel Clouds">
 </div>
----
+
 
 ## 〔 SOBRE MÍ 〕
 
