@@ -1,14 +1,10 @@
 <div align="center">
-  <img src="./azu_pixel_clouds.gif" width="100%" alt="AZU - Pixel Clouds">
+  <img src="./azu_pixel_clouds_fixed.gif" width="75%" alt="AZU Pixel Clouds">
 </div>
+
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:18243B,50:353052,100:18243B&text=▅▀▅%20%20▀█▄%20%20▐▄█%20%20█▄&fontColor=E5E7F2&fontSize=48&fontAlignY=42&desc=LEVEL%2001%20%E2%80%94%20QUALITY%20ASSURANCE&descAlignY=65&descSize=15&animation=fadeIn" width="100%" />
-
-**CLASS: SOFTWARE DEVELOPER IN PROGRESS**
-
+  <img src="./azu_pixel_clouds.gif" width="75%" alt="AZU - Pixel Clouds">
 </div>
-
 ---
 
 ## 〔 SOBRE MÍ 〕
