@@ -27,10 +27,14 @@ Me interesa construir soluciones, mejorar la calidad de las aplicaciones y optim
 
 <sub>KNOWLEDGE & TRAINING</sub>
 
-- Desarrollo Web Full Stack — UTN
 - Tecnicatura en Programación — UTN
-- Backend — Potrero Digital
-- Samsung Innovation Campus — Big Data
+- Desarrollo Web Full Stack — UTN
+- AI — OpenAI — Anthropic  — Google Cloud
+- Testing Automation — Talento Tech
+- Master en SQL server  &  SQL Server: Programación avanzada  — Udemy
+- Programación Front end &  Backend — Potrero Digital
+- Ciberseguridad  — Fundación Telefónica 
+
 
 ---
 
