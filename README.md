@@ -108,7 +108,7 @@ Me interesa construir soluciones, mejorar la calidad de las aplicaciones y optim
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-353052?style=for-the-badge&logo=linkedin&logoColor=E5E7F2)](https://www.linkedin.com/in/sheilajuarez/)
-[![GitHub](https://img.shields.io/badge/GitHub-18243B?style=for-the-badge&logo=github&logoColor=E5E7F2)](https://github.com/juarezz29)
+[![Email](https://img.shields.io/badge/Email-18243B?style=for-the-badge&logo=gmail&logoColor=E5E7F2)](mailto:juuaareezz29@gmail.com)
 
 </div>
 
