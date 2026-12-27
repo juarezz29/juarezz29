@@ -1,9 +1,5 @@
 <div align="center">
-  <img src="./azu_pixel_clouds_small.gif" width="100%" alt="AZU Pixel Clouds">
-</div>
-
-<div align="center">
-  <img src="./azu_pixel_clouds.gif" width="75%" alt="AZU - Pixel Clouds">
+  <img src="./header.svg" width="100%" alt="Sheila Juárez — QA Automation y Software Development">
 </div>
 
 
@@ -98,6 +94,20 @@ Me interesa construir soluciones, mejorar la calidad de las aplicaciones y optim
 
 - **[Automation Java Portfolio](https://github.com/juarezz29/ProyectoJAVAqa):** automatización web BDD del flujo de inicio de sesión de SauceDemo, con reportes de pruebas.<br>
   <sub>Java · Selenium · Cucumber · JUnit · Allure</sub>
+
+---
+
+## 〔 GITHUB ANALYTICS 〕
+
+<sub>CONTRIBUTIONS — STREAKS — ACTIVITY</sub>
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=juarezz29&theme=tokyonight&hide_border=true&background=10172B&ring=AFC3F1&fire=D9D5FF&currStreakLabel=D9D5FF&sideLabels=B8C7E9&dates=9AA9D0)](https://git.io/streak-stats)
+
+[![Contribution Graph](https://grag.rodriaum.com/graph?username=juarezz29&bg_color=10172B&color=B8C7E9&line=AFC3F1&point=D9D5FF&area=true&hide_border=true&custom_title=Contribution%20Graph)](https://github.com/juarezz29)
+
+</div>
 
 ---
 

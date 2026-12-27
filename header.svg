@@ -1,27 +1,42 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320">
   <defs>
     <linearGradient id="sky" x2="1" y2="1">
-      <stop stop-color="#18243B"/>
-      <stop offset="1" stop-color="#353052"/>
+      <stop stop-color="#10172B"/>
+      <stop offset=".55" stop-color="#202846"/>
+      <stop offset="1" stop-color="#453B66"/>
     </linearGradient>
+    <linearGradient id="glow" x2="0" y2="1">
+      <stop stop-color="#D9D5FF"/>
+      <stop offset="1" stop-color="#A9B9F3"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#B6C8F5" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
   </defs>
-  <rect width="1000" height="250" fill="url(#sky)"/>
-  <g fill="#52658B" opacity=".65">
-    <path d="M0 65h80V45h40V25h80v20h40v20h60v40h-60v20h-80v-20h-80V85H0z"/>
-    <path d="M650 55h70V35h50V15h90v20h50v20h90v60h-80v20h-90v-20h-80V95h-100z"/>
+  <rect width="1200" height="320" fill="url(#sky)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <g fill="#6479AA" opacity=".62">
+    <path d="M0 76h92V54h42V32h88v22h44v22h64v44h-64v22h-88v-22h-92V98H0z"/>
+    <path d="M830 66h70V44h52V22h98v22h52v22h98v66h-88v22h-98v-22h-88v-22h-96z"/>
   </g>
-  <g fill="#796B9B" opacity=".55">
-    <path d="M180 175h80v-20h40v-20h80v20h40v20h60v40H180z"/>
-    <path d="M650 180h60v-20h50v-20h80v20h50v20h110v40H650z"/>
+  <g fill="#9385B9" opacity=".52">
+    <path d="M0 228h92v-20h46v-20h82v20h42v20h86v44H0z"/>
+    <path d="M850 226h64v-20h52v-20h92v20h52v20h90v48H850z"/>
   </g>
-  <g fill="#A6B4D4" opacity=".55">
-    <path d="M0 210h100v-20h50v20h70v20H0z"/>
-    <path d="M850 10h50v20h100V10z"/>
+  <g fill="#AFC3F1" opacity=".82">
+    <path d="M106 174h34v-12h12v-12h28v12h14v12h28v12h-28v12h-46v-12h-42z"/>
+    <path d="M1000 164h42v-14h18v-14h34v14h16v14h34v12h-42v12h-56v-12h-46z"/>
   </g>
-  <g font-family="monospace" text-anchor="middle">
-    <text x="500" y="112" fill="#E5E7F2" font-size="54" font-weight="bold">▅▀▅  ▀█▄  ▐▄█  █▄</text>
-    <text x="500" y="157" fill="#B8C7E9" font-size="17">LEVEL 01 — QUALITY ASSURANCE</text>
-    <text x="500" y="184" fill="#C4B7E9" font-size="14">CLASS: SOFTWARE DEVELOPER IN PROGRESS</text>
+  <g fill="#E1D9FF">
+    <path d="M168 96h8v8h-8zM1032 96h8v8h-8zM720 42h8v8h-8zM278 248h8v8h-8z"/>
+    <path d="M728 68h4v20h-4zM720 76h20v4h-20zM380 242h4v16h-4zM374 248h16v4h-16z"/>
+  </g>
+  <g font-family="Verdana,Arial,sans-serif" text-anchor="middle">
+    <text x="600" y="126" fill="url(#glow)" font-size="17" font-weight="700" letter-spacing="6">PORTFOLIO · QUALITY &amp; SOFTWARE</text>
+    <text x="600" y="190" fill="#F4F2FF" font-size="52" font-weight="700" letter-spacing="1">SHEILA JUÁREZ</text>
+    <rect x="430" y="214" width="340" height="2" fill="#B8B8EE" opacity=".72"/>
+    <text x="600" y="252" fill="#D2D9F7" font-size="19" letter-spacing="2">QA AUTOMATION  ·  SOFTWARE DEVELOPMENT</text>
+    <text x="600" y="282" fill="#C4B7E9" font-size="13" letter-spacing="3">LEVEL UP — KEEP BUILDING</text>
   </g>
 </svg>
