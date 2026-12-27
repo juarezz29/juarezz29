@@ -84,7 +84,20 @@ Me interesa construir soluciones, mejorar la calidad de las aplicaciones y optim
 
 <sub>QUEST LOG — MY WORK</sub>
 
-<!-- Próximamente: proyectos y repositorios destacados. -->
+- **[Ocean Flow — Organizador personal](https://github.com/juarezz29/organizador-personal):** organizador personal con una interfaz inmersiva inspirada en un océano vivo.<br>
+  <sub>React · TypeScript · Vite · Tailwind CSS</sub>
+
+- **[Mis Turnos](https://github.com/juarezz29/Mis-Turnos):** gestor de reservas para peluquería, con panel para cancelar y reprogramar turnos. Incluye pruebas automatizadas.<br>
+  <sub>Next.js · TypeScript · Supabase · Java</sub>
+
+- **[Portfolio profesional](https://github.com/juarezz29/Mi-portfolio):** sitio personal para presentar experiencia en QA Automation, desarrollo de software e inteligencia artificial.<br>
+  <sub>HTML · CSS · JavaScript</sub>
+
+- **[Lemon Cakes & Others](https://github.com/juarezz29/local-comidas):** sitio adaptable para un emprendimiento de pastelería y comidas caseras, con menú interactivo e información de ubicación.<br>
+  <sub>HTML · CSS · JavaScript</sub>
+
+- **[Automation Java Portfolio](https://github.com/juarezz29/ProyectoJAVAqa):** automatización web BDD del flujo de inicio de sesión de SauceDemo, con reportes de pruebas.<br>
+  <sub>Java · Selenium · Cucumber · JUnit · Allure</sub>
 
 ---
 
