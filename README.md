@@ -31,23 +31,25 @@ Me interesa construir soluciones, mejorar la calidad de las aplicaciones y optim
 ![React](https://img.shields.io/badge/React-353052?style=for-the-badge&logo=react&logoColor=E5E7F2)
 ![Node.js](https://img.shields.io/badge/Node.js-353052?style=for-the-badge&logo=nodedotjs&logoColor=E5E7F2)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-353052?style=for-the-badge&logo=bootstrap&logoColor=E5E7F2)
+![TypeScript](https://img.shields.io/badge/TypeScript-353052?style=for-the-badge&logo=typescript&logoColor=E5E7F2)
+![Angular](https://img.shields.io/badge/Angular-353052?style=for-the-badge&logo=angular&logoColor=E5E7F2)
+![Vue.js](https://img.shields.io/badge/Vue.js-353052?style=for-the-badge&logo=vuedotjs&logoColor=E5E7F2)
+![PHP](https://img.shields.io/badge/PHP-353052?style=for-the-badge&logo=php&logoColor=E5E7F2)
 
 **DATOS**
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-18243B?style=for-the-badge&logo=microsoftsqlserver&logoColor=E5E7F2)
 ![MySQL](https://img.shields.io/badge/MySQL-18243B?style=for-the-badge&logo=mysql&logoColor=E5E7F2)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18243B?style=for-the-badge&logo=postgresql&logoColor=E5E7F2)
-![MongoDB](https://img.shields.io/badge/MongoDB-18243B?style=for-the-badge&logo=mongodb&logoColor=E5E7F2)
 
 **QUALITY ASSURANCE**
 
 ![Testing manual](https://img.shields.io/badge/Testing_manual-18243B?style=for-the-badge&logoColor=E5E7F2)
 ![Postman](https://img.shields.io/badge/Postman-18243B?style=for-the-badge&logo=postman&logoColor=E5E7F2)
 ![Selenium](https://img.shields.io/badge/Selenium-18243B?style=for-the-badge&logo=selenium&logoColor=E5E7F2)
-![Cypress](https://img.shields.io/badge/Cypress-18243B?style=for-the-badge&logo=cypress&logoColor=E5E7F2)
 ![Playwright](https://img.shields.io/badge/Playwright-18243B?style=for-the-badge&logo=playwright&logoColor=E5E7F2)
-![JMeter](https://img.shields.io/badge/JMeter-18243B?style=for-the-badge&logo=apachejmeter&logoColor=E5E7F2)
 ![Jira](https://img.shields.io/badge/Jira-18243B?style=for-the-badge&logo=jira&logoColor=E5E7F2)
+![TestNG](https://img.shields.io/badge/TestNG-18243B?style=for-the-badge&logoColor=E5E7F2)
+![JUnit](https://img.shields.io/badge/JUnit-18243B?style=for-the-badge&logoColor=E5E7F2)
 
 **HERRAMIENTAS Y APIs**
 
@@ -55,6 +57,9 @@ Me interesa construir soluciones, mejorar la calidad de las aplicaciones y optim
 ![GitHub](https://img.shields.io/badge/GitHub-353052?style=for-the-badge&logo=github&logoColor=E5E7F2)
 ![Visual Studio Code](https://img.shields.io/badge/VS_Code-353052?style=for-the-badge&logo=visualstudiocode&logoColor=E5E7F2)
 ![REST](https://img.shields.io/badge/REST-353052?style=for-the-badge&logoColor=E5E7F2)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-353052?style=for-the-badge&logo=githubactions&logoColor=E5E7F2)
+![Jenkins](https://img.shields.io/badge/Jenkins-353052?style=for-the-badge&logo=jenkins&logoColor=E5E7F2)
+![Linux](https://img.shields.io/badge/Linux-353052?style=for-the-badge&logo=linux&logoColor=E5E7F2)
 
 </div>
 
