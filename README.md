@@ -19,7 +19,44 @@ Me interesa construir soluciones, mejorar la calidad de las aplicaciones y optim
 
 <sub>LEVEL UP — SKILLS & TOOLS</sub>
 
-<!-- Las tecnologías se incorporarán cuando terminemos de organizar tus aptitudes. -->
+<div align="center">
+
+**DESARROLLO**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-353052?style=for-the-badge&logo=javascript&logoColor=E5E7F2)
+![HTML5](https://img.shields.io/badge/HTML5-353052?style=for-the-badge&logo=html5&logoColor=E5E7F2)
+![CSS3](https://img.shields.io/badge/CSS3-353052?style=for-the-badge&logo=css3&logoColor=E5E7F2)
+![Python](https://img.shields.io/badge/Python-353052?style=for-the-badge&logo=python&logoColor=E5E7F2)
+![Java](https://img.shields.io/badge/Java-353052?style=for-the-badge&logo=openjdk&logoColor=E5E7F2)
+![React](https://img.shields.io/badge/React-353052?style=for-the-badge&logo=react&logoColor=E5E7F2)
+![Node.js](https://img.shields.io/badge/Node.js-353052?style=for-the-badge&logo=nodedotjs&logoColor=E5E7F2)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-353052?style=for-the-badge&logo=bootstrap&logoColor=E5E7F2)
+
+**DATOS**
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-18243B?style=for-the-badge&logo=microsoftsqlserver&logoColor=E5E7F2)
+![MySQL](https://img.shields.io/badge/MySQL-18243B?style=for-the-badge&logo=mysql&logoColor=E5E7F2)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18243B?style=for-the-badge&logo=postgresql&logoColor=E5E7F2)
+![MongoDB](https://img.shields.io/badge/MongoDB-18243B?style=for-the-badge&logo=mongodb&logoColor=E5E7F2)
+
+**QUALITY ASSURANCE**
+
+![Testing manual](https://img.shields.io/badge/Testing_manual-18243B?style=for-the-badge&logoColor=E5E7F2)
+![Postman](https://img.shields.io/badge/Postman-18243B?style=for-the-badge&logo=postman&logoColor=E5E7F2)
+![Selenium](https://img.shields.io/badge/Selenium-18243B?style=for-the-badge&logo=selenium&logoColor=E5E7F2)
+![Cypress](https://img.shields.io/badge/Cypress-18243B?style=for-the-badge&logo=cypress&logoColor=E5E7F2)
+![Playwright](https://img.shields.io/badge/Playwright-18243B?style=for-the-badge&logo=playwright&logoColor=E5E7F2)
+![JMeter](https://img.shields.io/badge/JMeter-18243B?style=for-the-badge&logo=apachejmeter&logoColor=E5E7F2)
+![Jira](https://img.shields.io/badge/Jira-18243B?style=for-the-badge&logo=jira&logoColor=E5E7F2)
+
+**HERRAMIENTAS Y APIs**
+
+![Git](https://img.shields.io/badge/Git-353052?style=for-the-badge&logo=git&logoColor=E5E7F2)
+![GitHub](https://img.shields.io/badge/GitHub-353052?style=for-the-badge&logo=github&logoColor=E5E7F2)
+![Visual Studio Code](https://img.shields.io/badge/VS_Code-353052?style=for-the-badge&logo=visualstudiocode&logoColor=E5E7F2)
+![REST](https://img.shields.io/badge/REST-353052?style=for-the-badge&logoColor=E5E7F2)
+
+</div>
 
 ---
 
